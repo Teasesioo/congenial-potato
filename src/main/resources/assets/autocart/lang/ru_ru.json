@@ -1,0 +1,11 @@
+{
+  "category.autocart.general": "AutoCart",
+  "key.autocart.toggle": "Включить / выключить AutoCart",
+  "key.autocart.cycle_range": "Переключить дистанцию работы",
+  "key.autocart.reload_config": "Перезагрузить конфигурацию AutoCart",
+  "text.autocart.enabled": "[AutoCart] Включён (дистанция: %s бл.)",
+  "text.autocart.disabled": "[AutoCart] Выключен",
+  "text.autocart.range_changed": "[AutoCart] Дистанция работы: %s бл.",
+  "text.autocart.config_reloaded": "[AutoCart] Конфигурация перезагружена",
+  "text.autocart.missing_items": "[AutoCart] Не хватает предметов: %s"
+}

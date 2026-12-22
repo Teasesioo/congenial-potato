@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "autocart",
+  "version": "${version}",
+  "name": "AutoCart",
+  "description": "Автоматическая система картинга (лук -> рельсы -> TNT-вагонетка) с управлением по клавише и HUD-статусом.",
+  "authors": [
+    "AutoCart Dev"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.autocart.AutoCartMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

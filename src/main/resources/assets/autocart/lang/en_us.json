@@ -1,0 +1,11 @@
+{
+  "category.autocart.general": "AutoCart",
+  "key.autocart.toggle": "Toggle AutoCart",
+  "key.autocart.cycle_range": "Cycle Working Range",
+  "key.autocart.reload_config": "Reload AutoCart Config",
+  "text.autocart.enabled": "[AutoCart] Enabled (range: %s blocks)",
+  "text.autocart.disabled": "[AutoCart] Disabled",
+  "text.autocart.range_changed": "[AutoCart] Working range: %s blocks",
+  "text.autocart.config_reloaded": "[AutoCart] Configuration reloaded",
+  "text.autocart.missing_items": "[AutoCart] Missing items: %s"
+}
